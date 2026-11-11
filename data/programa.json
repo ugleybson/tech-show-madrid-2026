@@ -1,7 +1,7 @@
 {
 "fonte": "https://www.techshowmadrid.es/programa-completo",
-"versao": 52,
-"actualizado_em": "2026-11-04T20:13:35Z",
+"versao": 53,
+"actualizado_em": "2026-11-11T07:35:56Z",
 "tracks": [
 {
 "id": "tech-keynote",
@@ -822,7 +822,7 @@
 {
 "nome": "Marta Rifà",
 "cargo": "Directora de Marketing Sur de Europa",
-"empresa": "Qonto",
+"empresa": "QONTO",
 "role": "orador"
 },
 {
@@ -1385,7 +1385,7 @@
 {
 "nome": "Justyna Torres",
 "cargo": "eCommerce Executive Director",
-"empresa": "Carrefour",
+"empresa": "CARREFOUR",
 "role": "orador"
 },
 {
@@ -1621,7 +1621,7 @@
 {
 "nome": "Jérémie Chang",
 "cargo": "Data Center Marketing manager, Europe",
-"empresa": "CARRIER",
+"empresa": "Carrier",
 "role": "orador"
 }
 ],
@@ -3816,7 +3816,7 @@
 {
 "nome": "Ángel Asensio Torres",
 "cargo": "Senior Account Manager",
-"empresa": "Factorial",
+"empresa": "FACTORIAL",
 "role": "orador"
 },
 {
@@ -4389,7 +4389,7 @@
 {
 "nome": "Jérémie Chang",
 "cargo": "Data Center Marketing manager, Europe",
-"empresa": "CARRIER",
+"empresa": "Carrier",
 "role": "orador"
 }
 ],
@@ -4752,7 +4752,7 @@
 {
 "nome": "Francisco Escalona",
 "cargo": "Chief Data and AI Officer",
-"empresa": "Carrefour",
+"empresa": "CARREFOUR",
 "role": "orador"
 },
 {
@@ -5019,7 +5019,7 @@
 {
 "nome": "Ana Bernad",
 "cargo": "Team Lead Account Manager",
-"empresa": "Carrefour",
+"empresa": "CARREFOUR",
 "role": "orador"
 },
 {
@@ -5051,7 +5051,7 @@
 {
 "nome": "Andrea Montoliu",
 "cargo": "Directora de España & LATAM",
-"empresa": "Wooclap",
+"empresa": "WOOCLAP",
 "role": "orador"
 }
 ],
@@ -5136,7 +5136,7 @@
 {
 "nome": "Marta Rifà",
 "cargo": "Directora de Marketing Sur de Europa",
-"empresa": "Qonto",
+"empresa": "QONTO",
 "role": "orador"
 }
 ],
@@ -5419,7 +5419,7 @@
 {
 "nome": "Manuel Achaques",
 "cargo": "Presales Team Lead Iberia y Latam",
-"empresa": "Hornetsecurity by Proofpoint",
+"empresa": "Hornetsecurity By Proofpoint",
 "role": "orador"
 }
 ],
@@ -9133,7 +9133,7 @@
 {
 "nome": "Martina Friedman",
 "cargo": "Talent Business Consultant",
-"empresa": "Factorial",
+"empresa": "FACTORIAL",
 "role": "orador"
 }
 ],
@@ -11670,7 +11670,7 @@
 {
 "nome": "Elena Giménez",
 "cargo": "Managing Director Speexx España",
-"empresa": "Speexx",
+"empresa": "SPEEXX",
 "role": "moderador"
 }
 ],
@@ -11691,7 +11691,7 @@
 {
 "nome": "Dr. Sébastien Pacchini",
 "cargo": "Head of Data & AI operation",
-"empresa": "Renault Group",
+"empresa": "RENAULT GROUP",
 "role": "orador"
 }
 ],
@@ -11769,7 +11769,7 @@
 {
 "nome": "Eulàlia Escoda",
 "cargo": "AI Portfolio Operations & Communications Lead",
-"empresa": "Sanofi",
+"empresa": "SANOFI",
 "role": "orador"
 },
 {
